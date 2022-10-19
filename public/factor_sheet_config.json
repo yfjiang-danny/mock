@@ -1,0 +1,1821 @@
+{
+  "factor.factor": {
+    "column_edit_layout": [
+      {
+        "column_ids": [
+          "brief_introduction",
+          "website",
+          "features",
+          "qualifications",
+          "number_of_ltm_3m_news",
+          "verticals",
+          "hard_technologies",
+          "ins_investors",
+          "ins_investor_entities",
+          "latest_deal_type",
+          "latest_deal_date",
+          "latest_deal_size",
+          "number_of_deals",
+          "financing_stage",
+          "financing_frequency",
+          "median_of_vertical_financing_frequency",
+          "number_of_investments",
+          "number_of_commitments"
+        ],
+        "group_id": "pevc_info",
+        "group_name": "PEVC 指标"
+      },
+      {
+        "column_ids": [
+          "saic_legal_name",
+          "social_credit_id",
+          "corporation_type",
+          "registered_capital_currency",
+          "registered_capital",
+          "registered_capital_by_cny",
+          "is_increase_registered_capital_ltm",
+          "paid_in_capital_cny",
+          "is_increase_paid_in_capital_last_two_annual_reports",
+          "founded_on",
+          "enterprise_physical_address_original",
+          "enterprise_physical_address_province",
+          "enterprise_physical_address_city",
+          "enterprise_physical_address_zone",
+          "registered_address_original",
+          "registered_address_province",
+          "registered_address_city",
+          "registered_address_zone",
+          "registration_authority",
+          "registration_status",
+          "legal_person",
+          "former_names",
+          "operating_period",
+          "business_label",
+          "shareholder_count",
+          "shareholders",
+          "wholly_owned_subsidiaries_shareholders",
+          "holding_shareholders",
+          "joint_stock_shareholders",
+          "percentage_of_domestic_shareholders",
+          "percentage_of_outlands_shareholders",
+          "beneficiaries",
+          "actual_controller",
+          "is_state_owned_background",
+          "is_central_state_owned_background",
+          "enterprise_investment_count",
+          "invested_enterprise_registered_address",
+          "wholly_owned_subsidiaries_count",
+          "wholly_owned_subsidiaries_registered_address",
+          "holding_company_count",
+          "holding_company_registered_address",
+          "latest_announced_number_of_employees_year",
+          "number_of_employees",
+          "latest_announced_social_insurance_year",
+          "number_of_worker_with_worker_basic_endowment_insurance",
+          "number_of_worker_with_unemployed_insurance",
+          "number_of_worker_with_basic_medical_insurance",
+          "number_of_workers_with_employment_injury_insurance",
+          "number_of_workers_with_maternity_insurance",
+          "payment_base_of_basic_endowment_insurance_for_urban_employees",
+          "payment_base_of_unemployment_insurance",
+          "payment_base_of_basic_medical_insurance",
+          "payment_base_of_maternity_insurance",
+          "business_exception",
+          "administrative_penalty",
+          "illegal_and_dishonest"
+        ],
+        "group_id": "saic_factor",
+        "group_name": "工商指标"
+      },
+      {
+        "column_ids": [
+          "number_of_patents",
+          "number_of_patent_status_authorized",
+          "number_of_invention_patents",
+          "number_of_practical_patents",
+          "number_of_industrial_design_patents",
+          "number_of_valid_patents",
+          "number_of_review_patents",
+          "number_of_invalid_patents",
+          "number_of_ineffective_patents",
+          "number_of_ltm_invention_patents",
+          "number_of_ltm_practical_patents",
+          "number_of_ltm_industrial_design_patents"
+        ],
+        "group_id": "patent_factor",
+        "group_name": "专利指标"
+      },
+      {
+        "column_ids": [
+          "number_of_ltm_recruits",
+          "average_of_ltm_salary",
+          "median_of_ltm_salary",
+          "region_of_ltm_recruitment",
+          "number_of_ltm_undergraduates",
+          "percentage_of_ltm_undergraduates",
+          "number_of_ltm_0_year",
+          "percentage_of_ltm_0_year",
+          "number_of_ltm_1_to_3_year",
+          "percentage_of_ltm_1_to_3_year",
+          "number_of_ltm_3_to_5_year",
+          "percentage_of_ltm_3_to_5_year",
+          "number_of_ltm_5_to_10_year",
+          "percentage_of_ltm_5_to_10_year",
+          "number_of_ltm_more_than_10_year",
+          "percentage_of_ltm_more_than_10_year",
+          "percentage_of_intership",
+          "percentage_of_parttime_job",
+          "percentage_of_fulltime_job",
+          "percentage_of_management_position",
+          "percentage_of_technical_position",
+          "percentage_of_functional_position",
+          "percentage_of_marketing_position",
+          "percentage_of_operational_position",
+          "percentage_of_uncategorized_position"
+        ],
+        "group_id": "recruitment_factor",
+        "group_name": "招聘指标"
+      },
+      {
+        "column_ids": [
+          "number_of_software_copyrights",
+          "number_of_ltm_software_copyrights"
+        ],
+        "group_id": "software_copyrights_factor",
+        "group_name": "软著指标"
+      },
+      {
+        "column_ids": ["integrity_score"],
+        "group_id": "index",
+        "group_name": "指数"
+      },
+      {
+        "column_ids": [
+          "a_share_listing_status",
+          "a_share_listing_address",
+          "a_share_listing_date",
+          "a_share_listing_announcement_date",
+          "a_share_capitalization",
+          "hk_share_listing_address",
+          "hk_share_listing_status",
+          "hk_share_listing_date",
+          "hk_share_listing_announcement_date",
+          "hk_share_capitalization",
+          "us_share_listing_status",
+          "us_share_listing_date",
+          "us_share_listing_announcement_date",
+          "us_share_capitalization",
+          "industry_classification_from_wind",
+          "industry_classification_from_citic",
+          "industry_classification_from_yangtze",
+          "industry_classification_from_sfc",
+          "industry_classification_from_shenwan",
+          "industry_classification_from_hs",
+          "industry_classification_from_gics"
+        ],
+        "group_id": "secondary_market_factor",
+        "group_name": "二级市场指标"
+      }
+    ],
+    "columns": {
+      "a_share_capitalization": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "a_share_capitalization",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.chart.a_share_market_capital",
+            "title": "总市值（人民币）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 235,
+        "name": "A股最新总市值（人民币）",
+        "type": "numeric"
+      },
+      "a_share_listing_address": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "a_share_listing_address",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_a_share",
+            "title": "A 股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "A股上市板块",
+        "type": "text"
+      },
+      "a_share_listing_announcement_date": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "a_share_listing_announcement_date",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_a_share",
+            "title": "A 股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "A股发行公告日期",
+        "type": "date"
+      },
+      "a_share_listing_date": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "a_share_listing_date",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_a_share",
+            "title": "A 股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "A股上市日期",
+        "type": "date"
+      },
+      "a_share_listing_status": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "a_share_listing_status",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_a_share",
+            "title": "A 股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "A股上市状况",
+        "type": "text"
+      },
+      "actual_controller": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "actual_controller",
+        "insights": [
+          {
+            "id": "saic-realm-service.actual_controller",
+            "title": "疑似实际控制人",
+            "type": "graph_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "疑似实际控制人",
+        "type": "text"
+      },
+      "administrative_penalty": {
+        "align": "middle",
+        "id": "administrative_penalty",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 154,
+        "name": "行政处罚信息​",
+        "type": "text"
+      },
+      "average_of_ltm_salary": {
+        "align": "left",
+        "id": "average_of_ltm_salary",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 262,
+        "name": "近一年招聘岗位平均工资（千/月）",
+        "type": "numeric"
+      },
+      "beneficiaries": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "beneficiaries",
+        "insights": [
+          {
+            "id": "saic-realm-service.beneficiaries",
+            "title": "最终受益人",
+            "type": "graph_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "最终受益人",
+        "type": "text"
+      },
+      "brief_introduction": {
+        "align": "left",
+        "id": "brief_introduction",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "企业简介",
+        "type": "text"
+      },
+      "business_exception": {
+        "align": "middle",
+        "id": "business_exception",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 166,
+        "name": "经营异常名录信息",
+        "type": "text"
+      },
+      "business_label": {
+        "align": "left",
+        "id": "business_label",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 404,
+        "name": "业务标签",
+        "type": "tag"
+      },
+      "business_scope": {
+        "align": "left",
+        "id": "business_scope",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 404,
+        "name": "经营范围",
+        "type": "text"
+      },
+      "column_serial": {
+        "align": "right",
+        "id": "column_serial",
+        "is_required": true,
+        "is_sortable": false,
+        "min_width": 65,
+        "name": "#",
+        "type": "text"
+      },
+      "corporation_type": {
+        "align": "left",
+        "id": "corporation_type",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "企业类型",
+        "type": "text"
+      },
+      "enterprise_investment_count": {
+        "align": "left",
+        "id": "enterprise_investment_count",
+        "insights": [
+          {
+            "id": "saic-realm-service.equity_graph",
+            "title": "股权穿透图",
+            "type": "equity_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "参股企业数量",
+        "type": "numeric"
+      },
+      "enterprise_physical_address_city": {
+        "align": "left",
+        "id": "enterprise_physical_address_city",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "经营地址（地级）",
+        "type": "text"
+      },
+      "enterprise_physical_address_original": {
+        "align": "left",
+        "id": "enterprise_physical_address_original",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "经营地址",
+        "type": "text"
+      },
+      "enterprise_physical_address_province": {
+        "align": "left",
+        "id": "enterprise_physical_address_province",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "经营地址（省级）",
+        "type": "text"
+      },
+      "enterprise_physical_address_zone": {
+        "align": "left",
+        "id": "enterprise_physical_address_zone",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "经营地址（区县级）",
+        "type": "text"
+      },
+      "features": {
+        "align": "left",
+        "id": "features",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "特色指标",
+        "type": "tag"
+      },
+      "financing_frequency": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "financing_frequency",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.speed_of_finance",
+            "title": "企业 \u0026 行业融资速度（月/次）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 223,
+        "name": "企业融资速度（月/次）",
+        "type": "numeric"
+      },
+      "financing_stage": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "financing_stage",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.deal_event",
+            "title": "融资阶段",
+            "type": "single_point_event_timeline"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "融资阶段",
+        "type": "text"
+      },
+      "former_names": {
+        "align": "left",
+        "id": "former_names",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "曾用名",
+        "type": "tag"
+      },
+      "founded_on": {
+        "align": "left",
+        "id": "founded_on",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "成立日期",
+        "type": "date"
+      },
+      "hard_technologies": {
+        "align": "left",
+        "id": "hard_technologies",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "硬科技赛道",
+        "type": "tag"
+      },
+      "hk_share_capitalization": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "hk_share_capitalization",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.chart.hk_share_market_capital",
+            "title": "总市值（港币）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 223,
+        "name": "港股最新总市值（港币）",
+        "type": "numeric"
+      },
+      "hk_share_listing_address": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "hk_share_listing_address",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_hk_share",
+            "title": "港股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "港股上市板块",
+        "type": "text"
+      },
+      "hk_share_listing_announcement_date": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "hk_share_listing_announcement_date",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_hk_share",
+            "title": "港股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "港股发行公告日期",
+        "type": "date"
+      },
+      "hk_share_listing_date": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "hk_share_listing_date",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_hk_share",
+            "title": "港股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "港股上市日期",
+        "type": "date"
+      },
+      "hk_share_listing_status": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "hk_share_listing_status",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_hk_share",
+            "title": "港股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "港股上市状况",
+        "type": "text"
+      },
+      "holding_company_count": {
+        "align": "left",
+        "id": "holding_company_count",
+        "insights": [
+          {
+            "id": "saic-realm-service.equity_graph",
+            "title": "股权穿透图",
+            "type": "equity_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 175,
+        "name": "控股子公司数量",
+        "type": "numeric"
+      },
+      "holding_company_registered_address": {
+        "align": "left",
+        "id": "holding_company_registered_address",
+        "insights": [
+          {
+            "id": "saic-realm-service.equity_graph",
+            "title": "股权穿透图",
+            "type": "equity_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 404,
+        "name": "控股子公司注册地址（所在地区）",
+        "type": "text"
+      },
+      "holding_shareholders": {
+        "align": "left",
+        "id": "holding_shareholders",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "持股50%及以上股东",
+        "type": "tag"
+      },
+      "illegal_and_dishonest": {
+        "align": "middle",
+        "id": "illegal_and_dishonest",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 274,
+        "name": "严重违法失信企业名单（黑名单）信息",
+        "type": "text"
+      },
+      "industry_classification_from_citic": {
+        "align": "left",
+        "id": "industry_classification_from_citic",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "中信分类",
+        "type": "text"
+      },
+      "industry_classification_from_gics": {
+        "align": "left",
+        "id": "industry_classification_from_gics",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "GICS 分类",
+        "type": "text"
+      },
+      "industry_classification_from_hs": {
+        "align": "left",
+        "id": "industry_classification_from_hs",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "港交所分类",
+        "type": "text"
+      },
+      "industry_classification_from_sfc": {
+        "align": "left",
+        "id": "industry_classification_from_sfc",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "证监会分类",
+        "type": "text"
+      },
+      "industry_classification_from_shenwan": {
+        "align": "left",
+        "id": "industry_classification_from_shenwan",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "申万分类",
+        "type": "text"
+      },
+      "industry_classification_from_wind": {
+        "align": "left",
+        "id": "industry_classification_from_wind",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "万得分类",
+        "type": "text"
+      },
+      "industry_classification_from_yangtze": {
+        "align": "left",
+        "id": "industry_classification_from_yangtze",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "长江分类",
+        "type": "text"
+      },
+      "ins_investor_entities": {
+        "align": "left",
+        "id": "ins_investor_entities",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "机构投资方主体公司",
+        "type": "text"
+      },
+      "ins_investors": {
+        "align": "left",
+        "id": "ins_investors",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "机构投资方",
+        "type": "tag"
+      },
+      "integrity_score": {
+        "align": "left",
+        "id": "integrity_score",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "完整性得分",
+        "type": "numeric"
+      },
+      "invested_enterprise_registered_address": {
+        "align": "left",
+        "id": "invested_enterprise_registered_address",
+        "insights": [
+          {
+            "id": "saic-realm-service.equity_graph",
+            "title": "股权穿透图",
+            "type": "equity_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 404,
+        "name": "参股企业注册地址（所在地区）",
+        "type": "text"
+      },
+      "is_central_state_owned_background": {
+        "align": "left",
+        "id": "is_central_state_owned_background",
+        "insights": [
+          {
+            "id": "saic-realm-service.equity_graph",
+            "title": "股权穿透图",
+            "type": "equity_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 158,
+        "name": "是否有央企背景",
+        "type": "text"
+      },
+      "is_increase_paid_in_capital_last_two_annual_reports": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "is_increase_paid_in_capital_last_two_annual_reports",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.paid_in_capital",
+            "title": "实缴资本（折合人民币）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 242,
+        "name": "最近两次年报间有实缴资本增长",
+        "type": "text"
+      },
+      "is_increase_registered_capital_ltm": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "is_increase_registered_capital_ltm",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.registered_capital",
+            "title": "注册资本（折合人民币）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "近一年有注册资本增长",
+        "type": "text"
+      },
+      "is_state_owned_background": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "is_state_owned_background",
+        "insights": [
+          {
+            "id": "saic-realm-service.equity_graph",
+            "title": "股权穿透图",
+            "type": "equity_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 158,
+        "name": "是否有国资背景",
+        "type": "text"
+      },
+      "joint_stock_shareholders": {
+        "align": "left",
+        "id": "joint_stock_shareholders",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "持股50%以下股东",
+        "type": "tag"
+      },
+      "latest_announced_number_of_employees_year": {
+        "align": "left",
+        "id": "latest_announced_number_of_employees_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "最新从业人数披露年份",
+        "type": "date"
+      },
+      "latest_announced_social_insurance_year": {
+        "align": "left",
+        "id": "latest_announced_social_insurance_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "最新社保信息披露年份",
+        "type": "date"
+      },
+      "latest_deal_date": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "latest_deal_date",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.deal_event",
+            "title": "时间轴",
+            "type": "single_point_event_timeline"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "最近融资日期",
+        "type": "date"
+      },
+      "latest_deal_size": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "latest_deal_size",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.deal_event",
+            "title": "时间轴",
+            "type": "single_point_event_timeline"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "最近融资金额",
+        "type": "numeric"
+      },
+      "latest_deal_type": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "latest_deal_type",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.deal_event",
+            "title": "时间轴",
+            "type": "single_point_event_timeline"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "最近融资轮次",
+        "type": "text"
+      },
+      "legal_person": {
+        "align": "left",
+        "id": "legal_person",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "法定代表人",
+        "type": "text"
+      },
+      "median_of_ltm_salary": {
+        "align": "left",
+        "id": "median_of_ltm_salary",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 274,
+        "name": "近一年招聘岗位工资中位数（千/月）",
+        "type": "numeric"
+      },
+      "median_of_vertical_financing_frequency": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "median_of_vertical_financing_frequency",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.speed_of_finance",
+            "title": "企业 \u0026 行业融资速度（月/次）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 259,
+        "name": "行业融资速度中位数（月/次）",
+        "type": "numeric"
+      },
+      "number_of_commitments": {
+        "align": "left",
+        "id": "number_of_commitments",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "对外基金投资次数",
+        "type": "numeric"
+      },
+      "number_of_deals": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "number_of_deals",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.deal_event",
+            "title": "时间轴",
+            "type": "single_point_event_timeline"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "融资总轮数",
+        "type": "numeric"
+      },
+      "number_of_employees": {
+        "align": "left",
+        "id": "number_of_employees",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.number_of_employees",
+            "title": "从业人数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "该年度从业人数",
+        "type": "numeric"
+      },
+      "number_of_industrial_design_patents": {
+        "align": "left",
+        "id": "number_of_industrial_design_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "外观专利数量",
+        "type": "numeric"
+      },
+      "number_of_ineffective_patents": {
+        "align": "left",
+        "id": "number_of_ineffective_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "失效专利数量",
+        "type": "numeric"
+      },
+      "number_of_invalid_patents": {
+        "align": "left",
+        "id": "number_of_invalid_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "无效专利数量",
+        "type": "numeric"
+      },
+      "number_of_invention_patents": {
+        "align": "left",
+        "id": "number_of_invention_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "发明专利数量",
+        "type": "numeric"
+      },
+      "number_of_investments": {
+        "align": "left",
+        "id": "number_of_investments",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "对外项目投资次数",
+        "type": "numeric"
+      },
+      "number_of_ltm_0_year": {
+        "align": "left",
+        "id": "number_of_ltm_0_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 262,
+        "name": "近一年招聘岗位无工作经验要求数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_1_to_3_year": {
+        "align": "left",
+        "id": "number_of_ltm_1_to_3_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 322,
+        "name": "近一年招聘岗位要求 1-3 年工作经验数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_3_to_5_year": {
+        "align": "left",
+        "id": "number_of_ltm_3_to_5_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 322,
+        "name": "近一年招聘岗位要求 3-5 年工作经验数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_3m_news": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "number_of_ltm_3m_news",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.number_of_news",
+            "title": "近期新闻报道数量 ",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "近三个月新闻报道数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_5_to_10_year": {
+        "align": "left",
+        "id": "number_of_ltm_5_to_10_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 334,
+        "name": "近一年招聘岗位要求 5-10 年工作经验数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_industrial_design_patents": {
+        "align": "left",
+        "id": "number_of_ltm_industrial_design_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 202,
+        "name": "近一年新增外观专利数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_invention_patents": {
+        "align": "left",
+        "id": "number_of_ltm_invention_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 202,
+        "name": "近一年新增发明专利数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_more_than_10_year": {
+        "align": "left",
+        "id": "number_of_ltm_more_than_10_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 334,
+        "name": "近一年招聘岗位要求 10 年以上工作经验数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_practical_patents": {
+        "align": "left",
+        "id": "number_of_ltm_practical_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 202,
+        "name": "近一年新增实用新型数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_recruits": {
+        "align": "left",
+        "id": "number_of_ltm_recruits",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "近一年招聘数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_software_copyrights": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "number_of_ltm_software_copyrights",
+        "insights": [
+          {
+            "id": "sc-realm-service.chart.number_of_software_copyright_iry",
+            "title": "近一年软件著作权数量",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "近一年软件著作权数量",
+        "type": "numeric"
+      },
+      "number_of_ltm_undergraduates": {
+        "align": "left",
+        "id": "number_of_ltm_undergraduates",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 262,
+        "name": "近一年招聘岗位要求本科及以上数量",
+        "type": "numeric"
+      },
+      "number_of_patent_status_authorized": {
+        "align": "left",
+        "id": "number_of_patent_status_authorized",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "发明授权数量",
+        "type": "numeric"
+      },
+      "number_of_patents": {
+        "align": "left",
+        "id": "number_of_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "全部专利数量",
+        "type": "numeric"
+      },
+      "number_of_practical_patents": {
+        "align": "left",
+        "id": "number_of_practical_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "实用新型数量",
+        "type": "numeric"
+      },
+      "number_of_review_patents": {
+        "align": "left",
+        "id": "number_of_review_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "审中专利数量",
+        "type": "numeric"
+      },
+      "number_of_software_copyrights": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "number_of_software_copyrights",
+        "insights": [
+          {
+            "id": "sc-realm-service.chart.number_of_software_copyright",
+            "title": "软件著作权数量",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "软件著作权数量",
+        "type": "numeric"
+      },
+      "number_of_valid_patents": {
+        "align": "left",
+        "id": "number_of_valid_patents",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 142,
+        "name": "有效专利数量",
+        "type": "numeric"
+      },
+      "number_of_worker_with_basic_medical_insurance": {
+        "align": "left",
+        "id": "number_of_worker_with_basic_medical_insurance",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.payment_base_of_basic_medical_insurance_and_payment_base",
+            "title": "职工基本医疗保险人数/缴费基数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 247,
+        "name": "该年度职工基本医疗保险人数",
+        "type": "numeric"
+      },
+      "number_of_worker_with_unemployed_insurance": {
+        "align": "left",
+        "id": "number_of_worker_with_unemployed_insurance",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.number_of_worker_with_unemployed_insurance_and_payment_base",
+            "title": "失业保险人数/缴费基数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "该年度失业保险人数",
+        "type": "numeric"
+      },
+      "number_of_worker_with_worker_basic_endowment_insurance": {
+        "align": "left",
+        "id": "number_of_worker_with_worker_basic_endowment_insurance",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.number_of_worker_with_worker_basic_endowment_insurance_and_payment_base",
+            "title": "城镇职工基本养老保险人数/缴费基数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 271,
+        "name": "该年度城镇职工基本养老保险人数",
+        "type": "numeric"
+      },
+      "number_of_workers_with_employment_injury_insurance": {
+        "align": "left",
+        "id": "number_of_workers_with_employment_injury_insurance",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.number_of_workers_with_employment_injury_insurance",
+            "title": "工伤保险人数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "该年度工伤保险人数",
+        "type": "numeric"
+      },
+      "number_of_workers_with_maternity_insurance": {
+        "align": "left",
+        "id": "number_of_workers_with_maternity_insurance",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.number_of_workers_with_maternity_insurance_and_payment_base",
+            "title": "生育保险人数/缴费基数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "该年度生育保险人数",
+        "type": "numeric"
+      },
+      "operating_period": {
+        "align": "left",
+        "id": "operating_period",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 125,
+        "name": "营业期限",
+        "type": "text"
+      },
+      "paid_in_capital_cny": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "paid_in_capital_cny",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.paid_in_capital",
+            "title": "实缴资本（折合人民币）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 247,
+        "name": "实缴资本（万，折合人民币）",
+        "type": "numeric"
+      },
+      "payment_base_of_basic_endowment_insurance_for_urban_employees": {
+        "align": "left",
+        "id": "payment_base_of_basic_endowment_insurance_for_urban_employees",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.number_of_worker_with_worker_basic_endowment_insurance_and_payment_base",
+            "title": "城镇职工基本养老保险人数/缴费基数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 331,
+        "name": "该年度城镇职工基本养老保险缴费基数（万）",
+        "type": "numeric"
+      },
+      "payment_base_of_basic_medical_insurance": {
+        "align": "left",
+        "id": "payment_base_of_basic_medical_insurance",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.payment_base_of_basic_medical_insurance_and_payment_base",
+            "title": "职工基本医疗保险人数/缴费基数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 307,
+        "name": "该年度职工基本医疗保险缴费基数（万）",
+        "type": "numeric"
+      },
+      "payment_base_of_maternity_insurance": {
+        "align": "left",
+        "id": "payment_base_of_maternity_insurance",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.number_of_workers_with_maternity_insurance_and_payment_base",
+            "title": "生育保险人数/缴费基数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 259,
+        "name": "该年度生育保险缴费基数（万）",
+        "type": "numeric"
+      },
+      "payment_base_of_unemployment_insurance": {
+        "align": "left",
+        "id": "payment_base_of_unemployment_insurance",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.number_of_worker_with_unemployed_insurance_and_payment_base",
+            "title": "失业保险人数/缴费基数",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 259,
+        "name": "该年度失业保险缴费基数（万）",
+        "type": "numeric"
+      },
+      "percentage_of_domestic_shareholders": {
+        "align": "left",
+        "id": "percentage_of_domestic_shareholders",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "境内股东持股比例（%）",
+        "type": "numeric"
+      },
+      "percentage_of_fulltime_job": {
+        "align": "left",
+        "id": "percentage_of_fulltime_job",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘全职类岗位占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_functional_position": {
+        "align": "left",
+        "id": "percentage_of_functional_position",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘职能类岗位占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_intership": {
+        "align": "left",
+        "id": "percentage_of_intership",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘实习类岗位占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_ltm_0_year": {
+        "align": "left",
+        "id": "percentage_of_ltm_0_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 298,
+        "name": "近一年招聘岗位无工作经验要求占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_ltm_1_to_3_year": {
+        "align": "left",
+        "id": "percentage_of_ltm_1_to_3_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 358,
+        "name": "近一年招聘岗位要求 1-3 年工作经验占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_ltm_3_to_5_year": {
+        "align": "left",
+        "id": "percentage_of_ltm_3_to_5_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 358,
+        "name": "近一年招聘岗位要求 3-5 年工作经验占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_ltm_5_to_10_year": {
+        "align": "left",
+        "id": "percentage_of_ltm_5_to_10_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 370,
+        "name": "近一年招聘岗位要求 5-10 年工作经验占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_ltm_more_than_10_year": {
+        "align": "left",
+        "id": "percentage_of_ltm_more_than_10_year",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 370,
+        "name": "近一年招聘岗位要求 10 年以上工作经验占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_ltm_undergraduates": {
+        "align": "left",
+        "id": "percentage_of_ltm_undergraduates",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 298,
+        "name": "近一年招聘岗位要求本科及以上占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_management_position": {
+        "align": "left",
+        "id": "percentage_of_management_position",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘管理类岗位占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_marketing_position": {
+        "align": "left",
+        "id": "percentage_of_marketing_position",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘营销类岗位占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_operational_position": {
+        "align": "left",
+        "id": "percentage_of_operational_position",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘操作类岗位占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_outlands_shareholders": {
+        "align": "left",
+        "id": "percentage_of_outlands_shareholders",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "境外股东持股比例（%）",
+        "type": "numeric"
+      },
+      "percentage_of_parttime_job": {
+        "align": "left",
+        "id": "percentage_of_parttime_job",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘兼职类岗位占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_technical_position": {
+        "align": "left",
+        "id": "percentage_of_technical_position",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘技术类岗位占比（%）",
+        "type": "numeric"
+      },
+      "percentage_of_uncategorized_position": {
+        "align": "left",
+        "id": "percentage_of_uncategorized_position",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "招聘其他类岗位占比（%）",
+        "type": "numeric"
+      },
+      "qualifications": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "qualifications",
+        "insights": [
+          {
+            "id": "pevc-realm-service.chart.qualification",
+            "title": "企业资质 ",
+            "type": "single_point_event_timeline"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "企业资质",
+        "type": "tag"
+      },
+      "region_of_ltm_recruitment": {
+        "align": "left",
+        "id": "region_of_ltm_recruitment",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "近一年招聘岗位地区",
+        "type": "text"
+      },
+      "registered_address_city": {
+        "align": "left",
+        "id": "registered_address_city",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "注册地址（地级）",
+        "type": "text"
+      },
+      "registered_address_original": {
+        "align": "left",
+        "id": "registered_address_original",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "注册地址",
+        "type": "text"
+      },
+      "registered_address_province": {
+        "align": "left",
+        "id": "registered_address_province",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "注册地址（省级）",
+        "type": "text"
+      },
+      "registered_address_zone": {
+        "align": "left",
+        "id": "registered_address_zone",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "注册地址（区县级）",
+        "type": "text"
+      },
+      "registered_capital": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "registered_capital",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.registered_capital",
+            "title": "注册资本（折合人民币）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 235,
+        "name": "注册资本（万，原始币种）",
+        "type": "text"
+      },
+      "registered_capital_by_cny": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "registered_capital_by_cny",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.registered_capital",
+            "title": "注册资本（折合人民币）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 247,
+        "name": "注册资本（万，折合人民币）",
+        "type": "numeric"
+      },
+      "registered_capital_currency": {
+        "align": "left",
+        "id": "registered_capital_currency",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "注册资本币种",
+        "type": "text"
+      },
+      "registration_authority": {
+        "align": "left",
+        "id": "registration_authority",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "登记机关",
+        "type": "text"
+      },
+      "registration_status": {
+        "align": "left",
+        "id": "registration_status",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "登记状态",
+        "type": "text"
+      },
+      "saic_legal_name": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "saic_legal_name",
+        "insights": [
+          {
+            "id": "saic-realm-service.chart.saic_legal_name",
+            "title": "企业名称",
+            "type": "single_point_event_timeline"
+          }
+        ],
+        "is_required": true,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "企业名称",
+        "type": "text"
+      },
+      "shareholder_count": {
+        "align": "left",
+        "id": "shareholder_count",
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 214,
+        "name": "股东数量",
+        "type": "numeric"
+      },
+      "shareholders": {
+        "align": "left",
+        "id": "shareholders",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "所有股东",
+        "type": "tag"
+      },
+      "social_credit_id": {
+        "align": "left",
+        "id": "social_credit_id",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "统一社会信用代码",
+        "type": "text"
+      },
+      "us_share_capitalization": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "us_share_capitalization",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.chart.us_share_market_capital",
+            "title": "总市值（美元）",
+            "type": "chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 223,
+        "name": "美股最新总市值（美元）",
+        "type": "numeric"
+      },
+      "us_share_listing_announcement_date": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "us_share_listing_announcement_date",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_us_share",
+            "title": "美股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "美股发行公告日期",
+        "type": "date"
+      },
+      "us_share_listing_date": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "us_share_listing_date",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_us_share",
+            "title": "美股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "美股上市日期",
+        "type": "date"
+      },
+      "us_share_listing_status": {
+        "align": "left",
+        "hideable_icon": "hideable_icon",
+        "id": "us_share_listing_status",
+        "insights": [
+          {
+            "id": "secondary-market-realm-service.ipo_process_from_us_share",
+            "title": "美股发审进度图",
+            "type": "process_bar"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "美股上市状况",
+        "type": "text"
+      },
+      "verticals": {
+        "align": "left",
+        "id": "verticals",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "行业赛道",
+        "type": "tag"
+      },
+      "website": {
+        "align": "left",
+        "id": "website",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "官网",
+        "type": "tag"
+      },
+      "wholly_owned_subsidiaries_count": {
+        "align": "left",
+        "id": "wholly_owned_subsidiaries_count",
+        "insights": [
+          {
+            "id": "saic-realm-service.equity_graph",
+            "title": "股权穿透图",
+            "type": "equity_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": true,
+        "min_width": 175,
+        "name": "全资子公司数量",
+        "type": "numeric"
+      },
+      "wholly_owned_subsidiaries_registered_address": {
+        "align": "left",
+        "id": "wholly_owned_subsidiaries_registered_address",
+        "insights": [
+          {
+            "id": "saic-realm-service.equity_graph",
+            "title": "股权穿透图",
+            "type": "equity_penetration_chart"
+          }
+        ],
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 404,
+        "name": "全资子公司注册地址（所在地区）",
+        "type": "text"
+      },
+      "wholly_owned_subsidiaries_shareholders": {
+        "align": "left",
+        "id": "wholly_owned_subsidiaries_shareholders",
+        "is_required": false,
+        "is_sortable": false,
+        "min_width": 214,
+        "name": "持股100%股东",
+        "type": "tag"
+      }
+    },
+    "default_columns": [
+      "column_serial",
+      "saic_legal_name",
+      "founded_on",
+      "registered_address_original",
+      "verticals",
+      "latest_deal_type"
+    ],
+    "default_fixed_columns": ["column_serial", "saic_legal_name"],
+    "icon": "",
+    "id": "factor.factor",
+    "name": "全部企业",
+    "row_type": "row_type_entity",
+    "unit_description": ""
+  }
+}
